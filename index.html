@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Toko Script Digital</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #0d0d0d;
+      color: #fff;
+      min-height: 100vh;
+    }
+    header {
+      background: linear-gradient(135deg, #1a1a2e, #16213e);
+      padding: 20px;
+      text-align: center;
+      border-bottom: 2px solid #00d4ff;
+    }
+    header h1 {
+      font-size: 2rem;
+      color: #00d4ff;
+      letter-spacing: 2px;
+    }
+    header p {
+      color: #aaa;
+      margin-top: 6px;
+      font-size: 0.95rem;
+    }
+    .hero {
+      text-align: center;
+      padding: 60px 20px 40px;
+      background: linear-gradient(180deg, #16213e, #0d0d0d);
+    }
+    .hero h2 {
+      font-size: 1.8rem;
+      color: #fff;
+      margin-bottom: 12px;
+    }
+    .hero p {
+      color: #aaa;
+      max-width: 500px;
+      margin: 0 auto 30px;
+      line-height: 1.6;
+    }
+    .btn {
+      display: inline-block;
+      background: #00d4ff;
+      color: #000;
+      padding: 12px 32px;
+      border-radius: 8px;
+      font-weight: bold;
+      text-decoration: none;
+      font-size: 1rem;
+      transition: opacity 0.2s;
+    }
+    .btn:hover { opacity: 0.85; }
+    .products {
+      padding: 40px 20px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    .products h3 {
+      text-align: center;
+      font-size: 1.4rem;
+      color: #00d4ff;
+      margin-bottom: 24px;
+    }
+    .card {
+      background: #1a1a2e;
+      border: 1px solid #00d4ff33;
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .card-info h4 { font-size: 1rem; color: #fff; margin-bottom: 4px; }
+    .card-info p { font-size: 0.85rem; color: #aaa; }
+    .card-price {
+      font-size: 1.1rem;
+      font-weight: bold;
+      color: #00d4ff;
+      white-space: nowrap;
+    }
+    .features {
+      background: #111;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    .features h3 { color: #00d4ff; margin-bottom: 24px; font-size: 1.3rem; }
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 16px;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    .feature-item {
+      background: #1a1a2e;
+      border-radius: 10px;
+      padding: 20px;
+    }
+    .feature-item .icon { font-size: 2rem; margin-bottom: 8px; }
+    .feature-item p { color: #ccc; font-size: 0.9rem; }
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #555;
+      font-size: 0.85rem;
+      border-top: 1px solid #222;
+    }
+    footer a { color: #00d4ff; text-decoration: none; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>⚡ TOKO SCRIPT DIGITAL</h1>
+  <p>Script & Tools Otomasi Berkualitas Tinggi</p>
+</header>
+
+<section class="hero">
+  <h2>Solusi Digital untuk Kebutuhan Anda</h2>
+  <p>Kami menyediakan berbagai script dan tools digital yang membantu otomasi pekerjaan Anda. Pembayaran otomatis, pengiriman instan.</p>
+  <a href="https://t.me/HanzAutoOrder_bot" class="btn">🛒 Beli Sekarang via Telegram</a>
+</section>
+
+<section class="products">
+  <h3>📜 Produk Kami</h3>
+
+  <div class="card">
+    <div class="card-info">
+      <h4>Script OTP Basic</h4>
+      <p>Script OTP untuk semua platform</p>
+    </div>
+    <div class="card-price">Rp 11.000</div>
+  </div>
+
+  <div class="card">
+    <div class="card-info">
+      <h4>Script Multi Akun V2</h4>
+      <p>Kelola banyak akun sekaligus</p>
+    </div>
+    <div class="card-price">Rp 35.000</div>
+  </div>
+
+  <div class="card">
+    <div class="card-info">
+      <h4>Script OTP Premium V7</h4>
+      <p>Versi terbaru dengan fitur lengkap</p>
+    </div>
+    <div class="card-price">Rp 75.000</div>
+  </div>
+</section>
+
+<section class="features">
+  <h3>✨ Kenapa Pilih Kami?</h3>
+  <div class="feature-grid">
+    <div class="feature-item">
+      <div class="icon">⚡</div>
+      <p>Pengiriman Instan setelah bayar</p>
+    </div>
+    <div class="feature-item">
+      <div class="icon">🔒</div>
+      <p>Pembayaran Aman & Terverifikasi</p>
+    </div>
+    <div class="feature-item">
+      <div class="icon">🤖</div>
+      <p>Bot Otomatis 24/7</p>
+    </div>
+    <div class="feature-item">
+      <div class="icon">💬</div>
+      <p>Support via Telegram</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Toko Script Digital &nbsp;|&nbsp; <a href="https://t.me/HanzAutoOrder_bot">Hubungi Kami</a></p>
+</footer>
+
+</body>
+</html>
